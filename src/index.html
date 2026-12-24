@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Level 1 Web Tasks</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+    <nav class="navbar">
+        <a class="brand" href="index.html">WebLab</a>
+        <button class="nav-toggle" id="menuToggle" aria-expanded="false" aria-controls="navDropdown">
+            Menu ▾
+        </button>
+        <ul class="nav-links" id="navDropdown">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="hero">
+        <h1>Build &amp; Interactive Web Starter</h1>
+        <p>Static multi-page structure paired with JavaScript event listeners, modals, dropdowns, and validation.</p>
+        <button class="btn" id="openModalBtn" type="button">Open Task Overview Modal</button>
+    </section>
+
+    <section class="cards">
+        <article class="card">
+            <h2>Task 1: Static Pages</h2>
+            <p>Navigation across Home, About, and Contact with responsive CSS media queries.</p>
+        </article>
+        <article class="card">
+            <h2>Task 3: JavaScript</h2>
+            <p>Interactive dropdown menu, modal dialog, and client-side contact form validation.</p>
+        </article>
+    </section>
+</main>
+
+<div class="modal-backdrop" id="infoModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <h2 id="modalTitle">Included Objectives</h2>
+        <ul>
+            <li>Responsive HTML/CSS layout with navbar and footer</li>
+            <li>Dropdown menu &amp; accessible modal controls</li>
+            <li>JavaScript form validation on the Contact page</li>
+        </ul>
+        <button class="btn" id="closeModalBtn" type="button">Close</button>
+    </div>
+</div>
+
+<footer class="site-footer">
+    <p>&copy; 2026 WebLab Starter. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
