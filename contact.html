@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Level 1 Web Tasks</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+    <nav class="navbar">
+        <a class="brand" href="index.html">WebLab</a>
+        <button class="nav-toggle" id="menuToggle" aria-expanded="false" aria-controls="navDropdown">
+            Menu ▾
+        </button>
+        <ul class="nav-links" id="navDropdown">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="panel">
+        <h1>Contact Us</h1>
+        <form id="contactForm" novalidate>
+            <div class="field">
+                <label for="name">Full Name</label>
+                <input id="name" name="name" type="text" required />
+                <small class="error" id="nameError"></small>
+            </div>
+
+            <div class="field">
+                <label for="email">Email Address</label>
+                <input id="email" name="email" type="email" required />
+                <small class="error" id="emailError"></small>
+            </div>
+
+            <div class="field">
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic">
+                    <option value="">Select a topic</option>
+                    <option value="feedback">Feedback</option>
+                    <option value="internship">Internship Query</option>
+                    <option value="support">Technical Support</option>
+                </select>
+                <small class="error" id="topicError"></small>
+            </div>
+
+            <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+                <small class="error" id="messageError"></small>
+            </div>
+
+            <button class="btn" type="submit">Submit</button>
+        </form>
+    </section>
+</main>
+
+<div class="modal-backdrop" id="successModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+        <h2 id="successTitle">Message Validated</h2>
+        <p id="successSummary"></p>
+        <button class="btn" id="closeSuccessBtn" type="button">Done</button>
+    </div>
+</div>
+
+<footer class="site-footer">
+    <p>&copy; 2026 WebLab Starter. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
